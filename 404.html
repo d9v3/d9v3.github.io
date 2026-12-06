@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Page introuvable — Page not found</title>
+<meta name="robots" content="noindex">
+<script>
+// Ancienne adresse du projet (d9v3/vanguard-beta, renommé vanguard) : même chemin sous /vanguard/.
+if (location.pathname.indexOf('/vanguard-beta/') === 0) {
+  location.replace('/vanguard/' + location.pathname.slice('/vanguard-beta/'.length) + location.search + location.hash);
+}
+</script>
+</head>
+<body style="background:#000;color:#eee;font:16px system-ui,sans-serif;padding:2rem">
+<p>Page introuvable. <a style="color:#f55" href="https://d9v3.github.io/vanguard/">Vanguard</a></p>
+<p lang="en">Page not found. <a style="color:#f55" href="https://d9v3.github.io/vanguard/">Vanguard</a></p>
+</body>
+</html>
